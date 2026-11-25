@@ -19,6 +19,15 @@
 After I finished tinkering with tone.js in jsbin, i wanted to try if it all worked in codespaces so I tried some things and found that i had to "force" the page to reload (ctrl + shift + r) in order for the changes to load. Once done I saw that the code worked perfectly.
 
 
+11/21/26
+Today I watched three short videos to get started, and as I watched I tried to code along. In the videos I didn't see anything that I hadn't seen yet for the most part, but coding along really helped me understand the code better than I did before.
+
+While I tinkered I took these notes:
+![alt text](image.png)
+
+
+
+
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
