@@ -67,7 +67,7 @@ synth.toDestination(); //comment this out if youre gonna use the effects above
 // });
 
 
-
+  // 12/06/26
 // melody
 
 const notes = ["E4","E4","B4","B4","C#5","C#5", "B4", null ,"A4","A4","G#4","G#4","F#4","F#4","E4", null,"B4","B4","A4","A4","G#4","G#4","F#4",null,"B4","B4","A4","A4","G#4","G#4","F#4",null,"E4","E4","B4","B4","C#5","C#5", "B4", null ,"A4","A4","G#4","G#4","F#4","F#4","E4", ]

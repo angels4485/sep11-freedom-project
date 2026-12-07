@@ -35,3 +35,42 @@ While I tinkered I took these notes:
 * Questions you still have
 * What you're going to try next
 -->
+
+12/06/26
+
+Today I learned how to create melodies!
+
+It wasn't too hard but I have to repeat a lot of code, at least for now. So far what I did was create an array with different notes in a certain order which would give me a melody. Afterwards I can simply start the sound as usual. However, I have to add a couple new lines of code in order to allow the melody to repeat  whenever a conditon (like clicking a button) is met, but so that it doesn't play forever.
+```js
+const notes = ["E4","E4","B4","B4","C#5","C#5", "B4", null ,"A4","A4","G#4","G#4","F#4","F#4","E4", null,"B4","B4","A4","A4","G#4","G#4","F#4",null,"B4","B4","A4","A4","G#4","G#4","F#4",null,"E4","E4","B4","B4","C#5","C#5", "B4", null ,"A4","A4","G#4","G#4","F#4","F#4","E4", ]
+
+const melody = new Tone.Sequence((time, note) => {
+  if (note) {
+    synth.triggerAttackRelease(note, "8n", time);
+  }
+}, notes, "4n");
+
+melody.loop = false;
+
+
+playBtn.addEventListener("click", async () => {
+  if (Tone.context.state !== "running") {
+    await Tone.start();
+  }
+
+    // Set the tempo to 100 BPM
+Tone.Transport.bpm.value = 100;
+
+
+
+Tone.Transport.stop();
+Tone.Transport.position = 0;
+
+  // Start the sequence and the global Transport clock
+melody.start(0);
+Tone.Transport.start();
+});
+```
+
+* `Tone.Transport.bpm.value = 100;` allows me to set a "pace" or rythm for the melody. And the code right under it is responsible for allowing the melody to repeat, and stopping it from playing infinitely.
+
